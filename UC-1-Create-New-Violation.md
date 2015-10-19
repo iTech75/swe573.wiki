@@ -6,6 +6,9 @@
 <td>Related requirement(s)</td><td>3</td>
 </tr>
 <tr>
+<td>UML</td><td><img src="https://github.com/iTech75/swe573/blob/master/Documentation/images/UC3.png"></td>
+</tr>
+<tr>
 <td>Description</td>
 <td>
 Any share of accessibility problem shall include;
