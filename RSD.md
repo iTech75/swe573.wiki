@@ -4,9 +4,9 @@
 3. [Non-Functional Requirements](#non-functional-requirements)
 4. [Questions](#questions)
 5. [Screen Mocks](#screen-mocks)
-  1. Login Screen
-  2. Home Screen
-  3. Create New Violation
+  1. [Login Screen](#login-screen)
+  2. [Home Screen](#home-screen)
+  3. [Create New Violation](#create-new-violation)
 
 
 #Introduction
