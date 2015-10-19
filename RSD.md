@@ -72,4 +72,4 @@ After grading, the community will be able to access various reports of different
 ![Home Screen Image](https://github.com/iTech75/swe573/blob/master/Documentation/images/home_mock.png)
 
 ##Create New Violation
-![Create New Violation Mock](https://github.com/iTech75/swe573/blob/master/Documentation/images/CreateNewviolation_mock.png)
+![Create New Violation Mock](https://github.com/iTech75/swe573/blob/master/Documentation/images/CreateNewViolation_mock.png)
