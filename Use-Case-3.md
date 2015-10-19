@@ -1,6 +1,9 @@
 <table>
 <tr>
-<td>Use Case Name</td><td>Use Case 3</td>
+<td>Use Case Name</td><td>Create New Violation</td>
+</tr>
+<tr>
+<td>Related requirement(s)</td><td>3</td>
 </tr>
 <tr>
 <td>Description</td>
