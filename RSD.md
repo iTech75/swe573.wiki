@@ -1,9 +1,9 @@
 #Contents
-1. [Introduction](#Introduction)
+1. [Introduction](#introduction)
 2. [Functional Requirements](#functional-requirements)
 3. [Non-Functional Requirements](#non-functional-requirements)
-4. Questions
-5. Screen Mocks
+4. [Questions](#questions)
+5. [Screen Mocks](#screen-mocks)
   1. Login Screen
   2. Home Screen
   3. Create New Violation
@@ -63,3 +63,6 @@ After grading, the community will be able to access various reports of different
 #Questions
 1. Will the application support multilingual features?
 2. Will the application / server decide the degree of violation or the community?
+
+#Screen Mocks
+
