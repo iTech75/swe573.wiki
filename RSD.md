@@ -1,7 +1,7 @@
 #Contents
-1. [Introduction](Introduction)
-2. [Functional Requirements](Functional-Requirements)
-3. [Non-Functional Requirements](Non-Functional-Requirements)
+1. [Introduction](#Introduction)
+2. [Functional Requirements](#Functional-Requirements)
+3. [Non-Functional Requirements](#Non-Functional-Requirements)
 4. Questions
 5. Screen Mocks
   1. Login Screen
