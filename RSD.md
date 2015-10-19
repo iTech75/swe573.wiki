@@ -65,4 +65,11 @@ After grading, the community will be able to access various reports of different
 2. Will the application / server decide the degree of violation or the community?
 
 #Screen Mocks
+##Login Screen
+![Login Screen Mock](https://github.com/iTech75/swe573/blob/master/Documentation/images/login_mock.png)
 
+##Home Screen
+![Home Screen Image](https://github.com/iTech75/swe573/blob/master/Documentation/images/home_mock.png)
+
+##Create New Violation
+![Create New Violation Mock](https://github.com/iTech75/swe573/blob/master/Documentation/images/CreateNewviolation_mock.png)
