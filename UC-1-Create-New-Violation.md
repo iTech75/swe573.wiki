@@ -48,4 +48,11 @@ Types of Violation shall be;
 <p>If a violation type is “Other”, that is uncategorized, then the community will decide the degree.
 </td>
 </tr>
+<tr>
+<td>Related Designs</td>
+<td>
+  <img src="https://github.com/iTech75/swe573/blob/master/Documentation/images/AD3.png">
+  <img src="https://github.com/iTech75/swe573/blob/master/Documentation/images/sd3.png">
+</td>
+</tr>
 </table>
