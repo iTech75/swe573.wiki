@@ -1,5 +1,6 @@
 #Contents
 1. [Introduction](#introduction)
+2. [Definitions](#definitions)
 2. [Functional Requirements](#functional-requirements)
 3. [Non-Functional Requirements](#non-functional-requirements)
 4. [Questions](#questions)
@@ -12,22 +13,28 @@
 #Introduction
 Accessibility Control Platform (ACP) will be a social platform of which users will share accessibility problems in their neighborhood. These shares will be measured and graded by the community.
 
-After grading, the community will be able to access various reports of different viewpoints on these shares. If any authorized organization which is responsible for the region of the shared accessibility problem is registered then they will be informed.
+After grading, the community will be able to access various reports of different viewpoints on these shares. If any authorized organization which is responsible for the region of the shared accessibility problem is registered then they will be informed of the violation.
+
+#Definitions
+* **ACP:** Accessibility Control Platform is the social platform including the application and the users. 
+* **User:** Any user that logged in the application.
+* **Authorized User:** A special user which flagged itself as authorized user for an specific area (geocode). Any violation around that specific area (a predefined distance from specified geocode) will be informed the the user via email.
+* **Violation:** is a share of accessibility problem made by the users of the platform.
 
 #Functional Requirements
-1. Any user that shall use the system should register using a unique email, user name and strong password. Email shall be used in login operations along with the password. 
+1. Any user that shall use the system should register using a unique email, username and strong password. Email shall be used in login operations along with the password. 
   1. ‘Forgot my password’ functionality shall be provided. User shall enter email address and if any user record matches that information then a new password will be send to the found user’s email address.
 
 
 2. Any user may identify itself as an authorized user (municipality or any responsible government organization) by selecting an option while registering.
-  1. Any authorized user should select a region (city, town or district) of responsibility. Any violation related to that region shall be also informed to that user.
+  1. Any authorized user should select a geocode of responsibility. Any violation that has occurred in a predefined distance from that geocode shall be informed to that user via email.
 
 
-3. Any share of accessibility problem shall include a photo of the issue, description, geolocation (mobile users) or address (desktop users), timestamp info and username of the user. If the user has any means to measure the area of problem, he/she can provide the type of violation and measurement results.
+3. Any share of accessibility violation shall include a photo of the issue, description, geolocation, timestamp info and username of the user. If the user has any means to measure the area of problem, he/she can provide the type of violation and measurement results.
   1. Types of Violation shall be: Pavement ramp, architectural obstacles, parking lot, bus stop, street furniture, access to buildings, indoor factors.
   2. For every types of violations, there shall be sub types, such as slope violation, width violation, surface coating violation, absence of level ground at the end of ramps, short ramps etc.
   3. For any violation that are not categorized yet should be entered as “Other”.
-  4. Degree of violation shall be represented as LOW, MEDIUM and HIGH. These levels shall be clearly identified for every types of violation so that application/community shall decide the level of violation by simply evaluating the measurements. For example; for pavement ramp violations, one of the expected measurement entry is the slope of the ramp (if any ramp exists). 1/12 (>8%) is the maximum allowed value. If the slope is more than 12% then it is considered dangerous. Therefor we can assume 9% is the LOW, 11% is the MEDIUM and 12% is the HIGH degree of violation for this type of accessibility problems.
+  4. Severity of violation shall be represented as LOW, MEDIUM and HIGH. These levels shall be clearly identified for every types of violation so that application/community shall decide the level of violation by simply evaluating the measurements. For example; for pavement ramp violations, one of the expected measurement entry is the slope of the ramp (if any ramp exists). 1/12 (>8%) is the maximum allowed value. If the slope is more than 12% then it is considered dangerous. Therefor we can assume 9% is the LOW, 11% is the MEDIUM and 12% is the HIGH degree of violation for this type of accessibility problems.
     1. If a violation type is “Other”, that is uncategorized, then the community will decide the degree.
 
 
