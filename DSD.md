@@ -30,7 +30,7 @@ After grading, the community will be able to access various reports of different
 
 #Violation Types
 
-Any share of accessibility violation shall include 
+Any share of accessibility violation shall include;
 
 |Field name  |Description                               |
 |------------|------------------------------------------|
@@ -39,11 +39,10 @@ Any share of accessibility violation shall include
 |Geolocation |exact location of the violation|
 |Timestamp   |time of violation creation|
 |Username    |user that created the violation|
-|Type        |type of the violation, these are pre defined values[Check violation types](violation-types)|
+|Type        |type of the violation, these are pre defined values [Check violation types]|
 
-  1. Types of Violation shall be: _Pavement ramp, architectural obstacles, parking lot, bus stop, street furniture, access to buildings, indoor factors_.
-  2. For every types of violations, there shall be a number of **controls**, such as slope , width, surface coating , absence of level ground at the end of ramps, short ramps etc.
-  3. For any violation that are not categorized yet should be entered as “Other”.
-  3. There shall be measurable and binary controls. Every measurable control shall have an expected value and danger value. Every violation shall be assigned a severity value according to these values.
-  4. Severity of violation shall be represented as LOW, MEDIUM and HIGH. These levels shall be clearly identified for every types of violation so that application/community shall decide the level of violation by simply evaluating the measurements. For example; for pavement ramp violations, one of the expected measurement entry is the slope of the ramp (if any ramp exists). 1/12 (>8%) is the maximum allowed value. If the slope is more than 12% then it is considered dangerous. Therefor we can assume 9% is the LOW, 11% is the MEDIUM and 12% is the HIGH degree of violation for this type of accessibility problems.
-    1. If a violation type is “Other”, that is uncategorized, then the community will decide the degree.
+For any violation that are not categorized yet should be entered as “Other”.
+
+For every types of violations, there shall be a number of **controls**, such as slope , width, surface coating , absence of level ground at the end of ramps, short ramps etc.
+
+There shall be measurable and binary controls. Every measurable control shall have an expected value and danger value. Every violation shall be assigned a severity value according to these values.
