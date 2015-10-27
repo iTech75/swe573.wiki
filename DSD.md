@@ -3,6 +3,8 @@
 #Contents
 1. [Introduction](#introduction)
 2. [Definitions](#definitions)
+3. [Violation Types](#violation-types)
+4. [Violation Controls](#violation-controls)
 
 
 #Introduction
@@ -46,3 +48,26 @@ For any violation that are not categorized yet should be entered as “Other”.
 For every types of violations, there shall be a number of **controls**, such as slope , width, surface coating , absence of level ground at the end of ramps, short ramps etc.
 
 There shall be measurable and binary controls. Every measurable control shall have an expected value and danger value. Every violation shall be assigned a severity value according to these values.
+
+#Violation Controls
+Instead of creating separate pages and tables for every different type of violations, a violation control mechanism will be introduced. In this system every type of violation will have a template of controls. These control can be measurable or binary. If it is measurable then user should provide a value and system will check that value with the expected value of that control.
+
+On the other hand, for binary controls, the existence of the control is important, user will only select if that control exists or not (for example, is there a surface coating on the pavement ramp).
+
+Here are the example templates:
+ 
+## Ramp Violations
+|control        |Type          |Expected Value|
+|---------------|--------------|--------------|
+|slope          |Measurable    |1/12          |
+|ramp width     |Measurable    |915mm         |
+|no surface coating|Binary        |False         |
+
+## Architectural Obstacles
+|control        |Type          |Expected Value|
+|---------------|--------------|--------------|
+|ground level difference|Binary|False         |
+|grid gap|Measurable    |13mm         |
+|Wrong grid gap orientation|Binary|False|
+|surface coating problem|Binary        |False|
+
