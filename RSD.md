@@ -61,13 +61,13 @@ After grading, the community will be able to access various reports of different
 8. Home page of the application will display a dashboard showing ‘5 most dangerous violations’, ‘Last 5 violations’, ‘Last 5 resolved violations’, ’5 most dangerous regions for handicap’, ’5 most proper regions for handicap’.
 
 
-9. Application will support reporting. Any user can use these reports. There will be static and dynamic reports:
+9. Application shall support reporting. Any user can use these reports. There will be static and dynamic reports:
   1. Static reports are:
     1. List of violations grouped by status.
     2. List of violations grouped by region.
     3. List of violations grouped by degree.
-    4. List of violations nearby
   2. Dynamic report page will include user inputs for status, region and degree. User can enter data in multiple inputs but not multiple entries into the same field. After executing of the report on server, corresponding records shall be displayed on the page.
+  3. Mobile application shall have an option to view nearby violations.
 
 10. Every view of any violation shall be counted by system to evaluate the reputation of the violation.
 
