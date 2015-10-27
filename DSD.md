@@ -3,7 +3,7 @@
 #Contents
 1. [Introduction](#introduction)
 2. [Definitions](#definitions)
-3. [Violation Types](#violation-types)
+3. [Violation](#violation)
 4. [Violation Controls](#violation-controls)
 
 
@@ -30,7 +30,7 @@ After grading, the community will be able to access various reports of different
   * **Measurable** ones shall have an expected value, danger level and a measured value,
   * **Binary** ones shall check the existence of any important feature.
 
-#Violation Types
+#Violation
 
 Any share of accessibility violation shall include;
 
