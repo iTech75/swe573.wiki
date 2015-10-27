@@ -51,8 +51,8 @@ After grading, the community will be able to access various reports of different
 5. The community shall vote for the severity of the violation shared by any user. Every user has the right to cast a vote for the severity of a violation. A user can cast a vote for any violation only once. A user can cast vote for any number of violations. This severity value shall be displayed separately. So there will be two severity value for every violation. One is calculated by the application using the measurements supplied by the users, second one is the average of the votes of the users.
 
 
-6. A status shall be assigned to every violation. Initial value shall be “OPEN”. When the violation resolved then status shall be updated to “RESOLVED”.
-  1. To be able to set the status of any violation to RESOLVED, one must supply a new photo of the violation place showing the new status of the area. 
+6. A status shall be assigned to every violation. Initial value shall be “OPEN”. When the violation resolved then status shall be updated to “FIXED”.
+  1. To be able to set the status of any violation to "FIXED", one must supply a new photo of the violation place showing the new status of the area. 
 
 
 7. The community of the application shall comment on the violations entered by any user including the original poster of the violation. 
@@ -68,6 +68,12 @@ After grading, the community will be able to access various reports of different
     3. List of violations grouped by degree.
     4. List of violations nearby
   2. Dynamic report page will include user inputs for status, region and degree. User can enter data in multiple inputs but not multiple entries into the same field. After executing of the report on server, corresponding records shall be displayed on the page.
+
+10. Every view of any violation shall be counted by system to evaluate the reputation of the violation.
+
+11. User activities and abusive actions (marking a violation as FIXED although it is not) shall be watch by the system to identify trust level of the users.
+
+12. System administrator shall be able to update any violation, ban users but cannot delete any violation.
 
 #Non-Functional Requirements
 1. Platform shall have a web application for PC users and Android application for mobile users. (Android version 4.1 or above)
