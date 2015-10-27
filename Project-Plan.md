@@ -22,22 +22,20 @@
 |T-M-4-401|Create Register (new user) Web Form|11-24-2015|M-4|-|
 |T-M-4-402|Create Forgot My Password Web Form|11-24-2015|M-4|-|
 |T-M-4-403|Create View/Update Controls Form|11-24-2015|M-4|-|
-
-|T-M-5-101|Create Update Violation Web Form
-|T-M-5-102|Implement Comment on violation functionality
-|T-M-5-103|Implement Report Abuse functionality
-|T-M-5-104|Implement Fix violation functionality
-
-|T-M-6-101|Implement Vote Severity functionality
-|T-M-6-104|Implement Evaluate Violation Reputation functionality
-|T-M-6-105|Implement Evaluate User functionality
-
-
-|T-M-7-101|Implement Create Dashboard functionality
-|T-M-7-102|Create View Dashboard Form
-|T-M-7-103|Create User Settings Form
-|T-M-7-104|Implement Inform Authorized User functionality
-
-|T-M-8-101|Create Reporting Form
-|T-M-8-102|Create Static Reports
-|T-M-8-103|Create Dynamic Reporting form
+|T-M-5-500|Add side functionalities to violations form|12-01-2015|M-5|Full functional violations form|
+|T-M-5-501|Create Update Violation Web Form|12-01-2015|M-5|-|
+|T-M-5-502|Implement Comment on violation functionality|12-01-2015|M-5|-|
+|T-M-5-503|Implement Report Abuse functionality|12-01-2015|M-5|-|
+|T-M-5-504|Implement Fix violation functionality|12-01-2015|M-5|-|
+|T-M-5-505|Implement Vote Severity functionality|12-01-2015|M-5|-|
+|T-M-6-600|Server background functionalities|12-8-2015|M-6|Fully functional server module|
+|T-M-6-601|Implement Evaluate Violation Reputation functionality|12-8-2015|M-6|-|
+|T-M-6-602|Implement Evaluate User functionality|12-8-2015|M-6|-|
+|T-M-6-603|Implement Create Dashboard functionality|12-8-2015|M-6|-|
+|T-M-6-604|Create View Dashboard Form|12-8-2015|M-6|-|
+|T-M-6-605|Create User Settings Form|12-8-2015|M-6|-|
+|T-M-6-606|Implement Inform Authorized User functionality|12-8-2015|M-6|-|
+|T-M-7-700|Implement Reporting functionality|12-15-2015|M-7|fully functional reporting pages|
+|T-M-7-701|Create Reporting Form|12-15-2015|M-7|-|
+|T-M-7-702|Create Static Reports|12-15-2015|M-7|-|
+|T-M-7-703|Create Dynamic Reporting form|12-15-2015|M-7|-|
