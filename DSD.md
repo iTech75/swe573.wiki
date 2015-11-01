@@ -76,3 +76,10 @@ Here are the example templates:
 |Unmounted free-standing object-Console|Measurable|Max|305 mm|null     |
 |Unmounted free-standing object-Height|Measurable|Between|685 mm/2030 mm|null|
 |Obstacle on pavement|Binary|False|True/False|sun blind;bench;babalar?;coffee tables and chairs;fountains;fire hydrant;grids;guy wire;landscaping;post boxes;park meters;phone boxes;signboards, instruction boards and traffic signs;frost deposit;street vendors;traffic lights;sculptures;phones;stations;waste containers;tree, bush, shrub etc.branches;other|
+
+##Parking Lot
+|control        |Type          |Comparison |Expected Value|Selection|
+|---------------|--------------|-----------|--------------|---------|
+|Distance to entrance|Measurable|Max       |50 m          |null     |
+|Distance between lots|Measurable|Min      |1.2 m         |null     |
+|Security zone at the back|Measurable|Min  |1.2 m         |null     |
