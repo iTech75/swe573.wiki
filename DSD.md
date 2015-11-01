@@ -57,21 +57,22 @@ On the other hand, for binary controls, the existence of the control is importan
 Here are the example templates:
  
 ## Ramp Violations
-|control        |Type          |Comparison |Expected Value|
-|---------------|--------------|-----------|--------------|
-|Slope          |Measurable    |Max        |1/12          |
-|Ramp width     |Measurable    |Min        |915 mm        |
-|No surface coating|Binary     |False      |True/False    |
+|control        |Type          |Comparison |Expected Value|Selection|
+|---------------|--------------|-----------|--------------|---------|
+|Slope          |Measurable    |Max        |1/12          |null     |
+|Ramp width     |Measurable    |Min        |915 mm        |null     |
+|No surface coating|Binary     |False      |True/False    |null     |
 
 ## Architectural Obstacles
 |control        |Type          |Comparison |Expected Value|Selection|
 |---------------|--------------|-----------|--------------|---------|
-|Ground level difference|Binary|False      |True/False    |Reason:Broken ground coating;fractures;grids;ramp-less pave-stone;gutter in the concrete;ground swell/settle due to freeze;railway;tree roots;extra low footstep;trunk edge-grid;misalignment of flume, street and the ramps;other|
-|Grid gap       |Measurable    |Max        |13 m          |
-|Grid gap-Wrong orientation|Binary|False   |True/False    |
-|Surface coating problem|Binary|False      |True/False    |
-|Raise on The Wall-size|Measurable|Between |685 mm/2030 mm|
-|Raise on The Wall-raise|Measurable|Max    |100 mm        |
-|Unmounted free-standing object|Binary|False|True/False   |
-|Unmounted free-standing object-Console|Measurable|Max|305 mm|
-|Unmounted free-standing object-Height|Measurable|Between|685 mm/2030 mm|
+|Ground level difference|Binary|False      |True/False    |Reason:Broken ground coating;fractures;grids;ramp-less pave-stone;gutter in the concrete;ground swell/settle due to freeze;railway;tree roots;extra low footstep;trunk edge-grid;misalignment of flume, street and the ramps;other|null    |
+|Grid gap       |Measurable    |Max        |13 m          |null     |
+|Grid gap-Wrong orientation|Binary|False   |True/False    |null     |
+|Surface coating problem|Binary|False      |True/False    |null     |
+|Raise on The Wall-size|Measurable|Between |685 mm/2030 mm|null     |
+|Raise on The Wall-raise|Measurable|Max    |100 mm        |null     |
+|Unmounted free-standing object|Binary|False|True/False   |null     |
+|Unmounted free-standing object-Console|Measurable|Max|305 mm|null     |
+|Unmounted free-standing object-Height|Measurable|Between|685 mm/2030 mm|null|
+|Obstacle on pavement|Binary|False|True/False|sun blind;bench;babalar?;coffee tables and chairs;fountains;fire hydrant;grids;guy wire;landscaping;post boxes;park meters;phone boxes;signboards, instruction boards and traffic signs;frost deposit;street vendors;traffic lights;sculptures;phones;stations;waste containers;tree, bush, shrub etc.branches;other|
