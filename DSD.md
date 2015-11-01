@@ -57,17 +57,21 @@ On the other hand, for binary controls, the existence of the control is importan
 Here are the example templates:
  
 ## Ramp Violations
-|control        |Type          |Expected Value|
-|---------------|--------------|--------------|
-|slope          |Measurable    |1/12          |
-|ramp width     |Measurable    |915mm         |
-|no surface coating|Binary        |False         |
+|control        |Type          |Comparison |Expected Value-1|
+|---------------|--------------|-----------|----------------|
+|Slope          |Measurable    |Max        |1/12            |
+|Ramp width     |Measurable    |Min        |915 mm          |
+|No surface coating|Binary     |False      |True/False      |
 
 ## Architectural Obstacles
-|control        |Type          |Expected Value|
-|---------------|--------------|--------------|
-|ground level difference|Binary|False         |
-|grid gap|Measurable    |13mm         |
-|Wrong grid gap orientation|Binary|False|
-|surface coating problem|Binary        |False|
-
+|control        |Type          |Comparison |Expected Value-1|
+|---------------|--------------|-----------|----------------|
+|Ground level difference|Binary|False      |True/False      |
+|Grid gap       |Measurable    |Max        |13 m            |
+|Grid gap-Wrong orientation|Binary|False   |True/False      |
+|Surface coating problem|Binary|False      |True/False      |
+|Raise on The Wall-size|Measurable|Between |685 mm/2030 mm  |
+|Raise on The Wall-raise|Measurable|Max    |100 mm          |
+|Unmounted free-standing object|Binary|False|True/False     |
+|Unmounted free-standing object-Console|Measurable|Max|305 mm|
+|Unmounted free-standing object-Height|Measurable|Between|685 mm/2030 mm|
