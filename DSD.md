@@ -3,6 +3,7 @@
 #Contents
 1. [Introduction](#introduction)
 2. [Definitions](#definitions)
+3. [Assumptions](#assumptions)
 3. [Violation](#violation)
 4. [Violation Controls](#violation-controls)
 
@@ -29,6 +30,9 @@ After grading, the community will be able to access various reports of different
 * **Controls:** These are the assigned to each violation types and determine the measurables for that particular violation. There are two different kinds of controls.
   * **Measurable** ones shall have an expected value, danger level and a measured value,
   * **Binary** ones shall check the existence of any important feature.
+
+#Assumptions
+* In the metadata definition of "Bus Stop violations" the distance values of road to bus stop and bus stop to wall type calculations may have a  conditional value like (Min 2.7 m road to back of bus stop , Min 2 m back of bus stop to wall) or (Min 3 m road to back of bus stop, Min 3-5 m from back of the bus stop to wall). Because Min 3-5 m (minimum between 3 and 5 meters long!) is not meaningful, for the sake of design concerns, 3-5 m has been converted to min 3 m. 
 
 #Violation
 
@@ -61,21 +65,21 @@ Here are the example templates:
 |---------------|--------------|-----------|--------------|---------|
 |Slope          |Measurable    |Max        |1/12          |null     |
 |Ramp width     |Measurable    |Min        |915 mm        |null     |
-|No surface coating|Binary     |False      |True/False    |null     |
+|Surface coating  problem|Binary|True/False|False         |null     |
 
 ## Architectural Obstacles
 |control        |Type          |Comparison |Expected Value|Selection|
 |---------------|--------------|-----------|--------------|---------|
-|Ground level difference|Binary|False      |True/False    |Reason:Broken ground coating;fractures;grids;ramp-less pave-stone;gutter in the concrete;ground swell/settle due to freeze;railway;tree roots;extra low footstep;trunk edge-grid;misalignment of flume, street and the ramps;other|null    |
+|Ground level difference|Binary|True/False |False         |Reason:Broken ground coating;fractures;grids;ramp-less pave-stone;gutter in the concrete;ground swell/settle due to freeze;railway;tree roots;extra low footstep;trunk edge-grid;misalignment of flume, street and the ramps;other|null    |
 |Grid gap       |Measurable    |Max        |13 m          |null     |
 |Grid gap-Wrong orientation|Binary|False   |True/False    |null     |
-|Surface coating problem|Binary|False      |True/False    |null     |
+|Surface coating problem|Binary|True/False |False         |null     |
 |Raise on The Wall-size|Measurable|Between |685 mm/2030 mm|null     |
 |Raise on The Wall-raise|Measurable|Max    |100 mm        |null     |
-|Unmounted free-standing object|Binary|False|True/False   |null     |
+|Unmounted free-standing object|Binary|True/False|False   |null     |
 |Unmounted free-standing object-Console|Measurable|Max|305 mm|null     |
 |Unmounted free-standing object-Height|Measurable|Between|685 mm/2030 mm|null|
-|Obstacle on pavement|Binary|False|True/False|sun blind;bench;babalar?;coffee tables and chairs;fountains;fire hydrant;grids;guy wire;landscaping;post boxes;park meters;phone boxes;signboards, instruction boards and traffic signs;frost deposit;street vendors;traffic lights;sculptures;phones;stations;waste containers;tree, bush, shrub etc.branches;other|
+|Obstacle on pavement|Binary|True/False|False|sun blind;bench;babalar?;coffee tables and chairs;fountains;fire hydrant;grids;guy wire;landscaping;post boxes;park meters;phone boxes;signboards, instruction boards and traffic signs;frost deposit;street vendors;traffic lights;sculptures;phones;stations;waste containers;tree, bush, shrub etc.branches;other|
 
 ##Parking Lot
 |control        |Type          |Comparison |Expected Value|Selection|
@@ -100,3 +104,6 @@ Here are the example templates:
 |Distance to entrance|Measurable|Max       |50 m          |null     |
 |Bus Stop-RoadToBackofBusStop|Measurable|Min|3(2.7)m      |null     |
 |Bus Stop-BackofBusStopToWall|Measurable|Min|3(2.0)m      |null     |
+|Bus Stop-Wrong sign placement|Binary|True/False|False    |null     |
+|Bus Stop-LeftpanelToSignDistance|Measurable|Exact|2 m    |null     |
+|Bus Stop-NoHalfPanelOnTheRight|Binary|True/False|False   |null     |
