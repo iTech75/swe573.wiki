@@ -83,3 +83,13 @@ Here are the example templates:
 |Distance to entrance|Measurable|Max       |50 m          |null     |
 |Distance between lots|Measurable|Min      |1.2 m         |null     |
 |Security zone at the back|Measurable|Min  |1.2 m         |null     |
+|Business center (existing)-For employees|Measurable|UserEntry|Known disabled personel/%100/|null|
+|Business center (existing)-For customers|Measurable|UserEntry|Capacity/%2(1)|null|
+|Business center (new)-For employees|Measurable|UserEntry|Capacity/%5(?)|null|
+|Business center (new)-For customers|Measurable|UserEntry|Capacity/%5(?)|null|
+|Shopping, entertainment and sport center-For employees|Measurable|UserEntry|Known disabled personel/%100/|null|
+|Shopping, entertainment and sport center-For employees|Measurable|UserEntry|Capacity/%6|null|
+|Rail Station, Metro parking-For employees|Measurable|UserEntry|Known disabled personel/%100|null|
+|Rail Station, Metro parking-For customers|Measurable|UserEntry|Capacity/%5|null|
+|Temples-For employees|Measurable|UserEntry|Known disabled personel/%100|null|
+|Temples-For customers|Measurable|Min|2|null|
