@@ -99,11 +99,31 @@ Here are the example templates:
 |Temples-For customers|Measurable|Min|2|null|
 
 ##Bus Stops
+###Inner city, Building Wall on the back
 |control        |Type          |Comparison |Expected Value|Selection|
 |---------------|--------------|-----------|--------------|---------|
-|Distance to entrance|Measurable|Max       |50 m          |null     |
 |Bus Stop-RoadToBackofBusStop|Measurable|Min|3(2.7)m      |null     |
-|Bus Stop-BackofBusStopToWall|Measurable|Min|3(2.0)m      |null     |
+|Bus Stop-BackofBusStopToWall|Measurable|Min|3(2)m        |null     |
 |Bus Stop-Wrong sign placement|Binary|True/False|False    |null     |
 |Bus Stop-LeftpanelToSignDistance|Measurable|Exact|2 m    |null     |
 |Bus Stop-NoHalfPanelOnTheRight|Binary|True/False|False   |null     |
+
+###Inner city, Green field on the back
+|control        |Type          |Comparison |Expected Value|Selection|
+|---------------|--------------|-----------|--------------|---------|
+|Bus Stop-RoadToFrontofBusStop|Measurable|Min|2(3)m       |null     |
+|Bus Stop-FrontofBusStopToGreenField|Measurable|Min|1.3(1.3)m|null  |
+|Bus Stop-Wrong sign placement|Binary|True/False|False    |null     |
+|Bus Stop-LeftpanelToSignDistance|Measurable|Exact|2 m    |null     |
+|Bus Stop-NoHalfPanelOnTheRight|Binary|True/False|False   |null     |
+
+###Out of town
+|control        |Type          |Comparison |Expected Value|Selection|
+|---------------|--------------|-----------|--------------|---------|
+|No indoor seat |Binary        |True/False |False         |null     |
+|No outdoor seat|Binary        |True/False |False         |null     |
+|No Ramp        |Binary        |True/False |False         |null     |
+|No textured-surface on the ramp|Binary|True/False|False  |null     |
+|Ramp width     |Measurable    |Min        |2 m           |null     |
+|Width of walk area in front of the bus stop|Measurable|Min|1.5 m|null|
+|Distance from start of the bus stop to ramp|Measurable|Min|7 m|null|
