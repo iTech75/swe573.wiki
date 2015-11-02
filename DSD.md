@@ -93,3 +93,10 @@ Here are the example templates:
 |Rail Station, Metro parking-For customers|Measurable|UserEntry|Capacity/%5|null|
 |Temples-For employees|Measurable|UserEntry|Known disabled personel/%100|null|
 |Temples-For customers|Measurable|Min|2|null|
+
+##Bus Stops
+|control        |Type          |Comparison |Expected Value|Selection|
+|---------------|--------------|-----------|--------------|---------|
+|Distance to entrance|Measurable|Max       |50 m          |null     |
+|Bus Stop-RoadToBackofBusStop|Measurable|Min|3(2.7)m      |null     |
+|Bus Stop-BackofBusStopToWall|Measurable|Min|3(2.0)m      |null     |
