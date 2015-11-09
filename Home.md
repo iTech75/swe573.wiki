@@ -7,10 +7,10 @@ After grading, the community will be able to access various reports of different
 
 [Project Plan](https://github.com/iTech75/swe573/wiki/Project-Plan)
 
-[Use Case Diagram](https://github.com/iTech75/swe573/wiki/Use-Case-Diagram)
-
 [RSD-Requirements Specification Document](https://github.com/iTech75/swe573/wiki/RSD)
 
-[DSD-Design Specification Document](https://github.com/iTech75/swe573/wiki/DSD)
+[Use Case Diagram](https://github.com/iTech75/swe573/wiki/Use-Case-Diagram)
 
-[Use Case Discriptions](https://github.com/iTech75/swe573/wiki/Use-Case-Diagram)
+[Use Case Discriptions](https://github.com/iTech75/swe573/wiki/Use-Cases)
+
+[DSD-Design Specification Document](https://github.com/iTech75/swe573/wiki/DSD)
