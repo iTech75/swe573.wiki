@@ -52,3 +52,10 @@
 |Related Requirements|3|
 |Description|Any violation that has occurred in a predefined distance from authorized user's geocode shall be informed to that user via email.|
 
+##View Violation
+|Use Case Name|View Violation|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|-|
+|Description|Violations shall be viewed by any user on the web platform. First |
+
