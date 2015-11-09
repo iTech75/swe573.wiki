@@ -71,7 +71,7 @@ After grading, the community will be able to access various reports of different
 
 10. Every view of any violation shall be counted by system to evaluate the reputation of the violation.
 
-11. User activities and abusive actions (marking a violation as FIXED although it is not) shall be watch by the system to identify trust level of the users.
+11. User activities and abusive actions (marking a violation as FIXED although it is not) shall be watch by the system to identify trust level of the users. Users shall be able to report any abuses.
 
 12. System administrator shall be able to update any violation, ban users but cannot delete any violation.
 
