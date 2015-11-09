@@ -57,5 +57,42 @@
 |-------------|-----|
 |Actors       |Web User (Authorized User, Admin)|
 |Related Requirements|-|
-|Description|Violations shall be viewed by any user on the web platform. First |
+|Description|Violations shall be viewed by any user on the web platform.|
 
+
+###Vote Severity
+|Use Case Name|Vote Severity|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|4|
+|Description|The community shall vote for the severity of the violation shared by any user. Every user has the right to cast a vote for the severity of a violation. A user can cast a vote for any violation only once. A user can cast vote for any number of violations. This severity value shall be displayed separately. So there will be two severity value for every violation. One is calculated by the application using the measurements supplied by the users, second one is the average of the votes of the users.|
+
+###Fix violation
+|Use Case Name|Fix violation|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|5, 5.i|
+|Description|A status shall be assigned to every violation. Initial value shall be “OPEN”. When the violation resolved then status shall be updated to “FIXED”. To be able to set the status of any violation to "FIXED", one must supply a new photo of the violation place showing the new status of the area|
+
+###Comment
+|Use Case Name|Comment|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|6|
+|Description|The community of the application shall comment on the violations entered by any user including the original poster of the violation.|
+
+
+###Report abuse
+|Use Case Name|Report abuse|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|10, 11|
+|Description|User activities and abusive actions (marking a violation as FIXED although it is not) shall be watch by the system to identify trust level of the users. Users shall be able to report any abuses. Admin can ban a reported user.|
+
+
+###Update violation
+|Use Case Name|Report abuse|
+|-------------|-----|
+|Actors       |Admin|
+|Related Requirements|11|
+|Description|System administrator shall be able to update any violation, but cannot delete any violation.|
