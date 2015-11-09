@@ -96,3 +96,62 @@
 |Actors       |Admin|
 |Related Requirements|11|
 |Description|System administrator shall be able to update any violation, but cannot delete any violation.|
+
+
+##Reporting
+|Use Case Name|Reporting|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|8|
+|Description|Application shall support reporting. Any user can use these reports. There will be static and dynamic reports.|
+
+###Static Reporting
+|Use Case Name|Static Reporting|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|8.i|
+|Description|Static reports are:<ul><li>List of violations grouped by status. <li>List of violations grouped by region. <li>List of violations grouped by degree.</ul>|
+
+###Dynamic Reporting
+|Use Case Name|Dynamic Reporting|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|8.ii|
+|Description|Dynamic report page will include user inputs for status, region and degree. User can enter data in multiple inputs but not multiple entries into the same field. After executing of the report on server, corresponding records shall be displayed on the page.|
+
+###View Dashboard
+|Use Case Name|View Dashboard|
+|-------------|-----|
+|Actors       |Web User (Authorized User, Admin)|
+|Related Requirements|7|
+|Description|Home page of the application will display a dashboard showing; <ul><li>‘5 most dangerous violations’, <li>‘Last 5 violations’, <li>‘Last 5 resolved violations’, <li>’5 most dangerous regions for handicap’, <li>’5 most proper regions for handicap’</ul>|
+
+##View nearby violations
+|Use Case Name|View nearby violations|
+|-------------|-----|
+|Actors       |Mobil User|
+|Related Requirements|8.iii|
+|Description|Mobile application shall have an option to view nearby violations.|
+
+##Create Dashboard
+|Use Case Name|Create Dashboard|
+|-------------|-----|
+|Actors       |Mobil User|
+|Related Requirements|7|
+|Description|Server job to prepare dashboard by summarizing data.|
+
+##Evaluate violation reputation
+|Use Case Name|Evaluate violation reputation|
+|-------------|-----|
+|Actors       |Mobil User|
+|Related Requirements|9|
+|Description|Server job to calculate violation reputations and actions.|
+
+##Evaluate user
+|Use Case Name|Evaluate user|
+|-------------|-----|
+|Actors       |Mobil User|
+|Related Requirements|11|
+|Description|Server job to calculate user reputations and actions.|
+
+
