@@ -1,5 +1,8 @@
 #Use Cases
 
+Click [here](https://github.com/iTech75/swe573/blob/master/Documentation/DSD/DSD-Project/UML_Designs.png) to view use case diagram.
+
+
 ##Login
 |Use Case Name|Login|
 |-------------|-----|
