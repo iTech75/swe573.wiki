@@ -1,1 +1,1 @@
-![Use cases](https://github.com/iTech75/swe573/blob/master/Documentation/DSD/DSD-Project/MainUseCases%20Use%20Case%20Diagram.png)
+![Use cases](https://github.com/iTech75/swe573/blob/master/Documentation/DSD/DSD-Project/UML_Designs.png)
