@@ -1,1 +1,2 @@
 * It seems that Android studio needs 64 bit version of JDK
+* Android Studio emulators needs "Intel Virtualization" which is not enabled on this notebook. I have to plug my phone for debuging, i need to turn developer options on by pressing 7 times on android version and select USB debuging ON. My phone seems not working with Android studio. So i checked the android studio installation to find out i need Google USB driver. but no luck!
