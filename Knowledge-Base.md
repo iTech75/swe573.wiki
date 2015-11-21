@@ -1,0 +1,1 @@
+* It seems that Android studio needs 64 bit version of JDK
