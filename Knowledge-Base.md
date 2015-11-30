@@ -7,3 +7,4 @@
 * Android Asynchronous Http Client: http://loopj.com/android-async-http/
 * IIS Express enable external request: http://stackoverflow.com/questions/3313616/iis-express-enable-external-request
 * IISExpress returns a 503 error from remote machines: http://stackoverflow.com/questions/3313616/iis-express-enable-external-request
+* To mirror android phone screen during presentation: https://code.google.com/p/android-screen-monitor/
